@@ -13,7 +13,7 @@ const PAGE_LINKS = {
   telegram: "https://t.me/YOUR_CHANNEL",
 
   biology: "biology.html",
-  chemistry: "chemistry.html",
+  chemistry: "https://chemisy.smartclassroom-lk-com.workers.dev",
   physics: "physics.html",
   generalEnglish: "general-english.html",
   generalKnowledge: "general-knowledge.html"
